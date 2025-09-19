@@ -1,0 +1,1002 @@
+[
+  {
+    "idx": 0,
+    "caption": "a person riding a motorcycle down a road",
+    "image": "dataset\\drive_subset\\0.jpg"
+  },
+  {
+    "idx": 1,
+    "caption": "a man and a woman playing a video game",
+    "image": "dataset\\drive_subset\\1.jpg"
+  },
+  {
+    "idx": 2,
+    "caption": "a person holding a bowl of food in their hands",
+    "image": "dataset\\drive_subset\\10.jpg"
+  },
+  {
+    "idx": 3,
+    "caption": "a herd of elephants",
+    "image": "dataset\\drive_subset\\100.jpg"
+  },
+  {
+    "idx": 4,
+    "caption": "a bathroom with a sink, toilet, and cabinet",
+    "image": "dataset\\drive_subset\\101.jpg"
+  },
+  {
+    "idx": 5,
+    "caption": "a pizza with sausage, tomatoes, and sausage on it",
+    "image": "dataset\\drive_subset\\102.jpg"
+  },
+  {
+    "idx": 6,
+    "caption": "two zebras eating grass",
+    "image": "dataset\\drive_subset\\103.jpg"
+  },
+  {
+    "idx": 7,
+    "caption": "two elephants in the wild",
+    "image": "dataset\\drive_subset\\104.jpg"
+  },
+  {
+    "idx": 8,
+    "caption": "a cat laying next to a computer mouse",
+    "image": "dataset\\drive_subset\\105.jpg"
+  },
+  {
+    "idx": 9,
+    "caption": "two women sitting at a table with wine glasses in their hands",
+    "image": "dataset\\drive_subset\\106.jpg"
+  },
+  {
+    "idx": 10,
+    "caption": "a man standing in front of a blackboard",
+    "image": "dataset\\drive_subset\\107.jpg"
+  },
+  {
+    "idx": 11,
+    "caption": "a man riding a bike in front of a food truck",
+    "image": "dataset\\drive_subset\\108.jpg"
+  },
+  {
+    "idx": 12,
+    "caption": "a train on the tracks",
+    "image": "dataset\\drive_subset\\109.jpg"
+  },
+  {
+    "idx": 13,
+    "caption": "a view of the beach from the balcony of a hotel",
+    "image": "dataset\\drive_subset\\11.jpg"
+  },
+  {
+    "idx": 14,
+    "caption": "a group of baseball players standing on a baseball field",
+    "image": "dataset\\drive_subset\\110.jpg"
+  },
+  {
+    "idx": 15,
+    "caption": "a man eating a hot dog in front of a building",
+    "image": "dataset\\drive_subset\\111.jpg"
+  },
+  {
+    "idx": 16,
+    "caption": "a woman holding a baby",
+    "image": "dataset\\drive_subset\\112.jpg"
+  },
+  {
+    "idx": 17,
+    "caption": "a man carrying a surfboard",
+    "image": "dataset\\drive_subset\\113.jpg"
+  },
+  {
+    "idx": 18,
+    "caption": "two men playing soccer",
+    "image": "dataset\\drive_subset\\114.jpg"
+  },
+  {
+    "idx": 19,
+    "caption": "an elephant in a zoo",
+    "image": "dataset\\drive_subset\\115.jpg"
+  },
+  {
+    "idx": 20,
+    "caption": "a baseball player standing on a baseball field",
+    "image": "dataset\\drive_subset\\116.jpg"
+  },
+  {
+    "idx": 21,
+    "caption": "a glass filled with a drink next to a slice of orange",
+    "image": "dataset\\drive_subset\\117.jpg"
+  },
+  {
+    "idx": 22,
+    "caption": "a soccer player on the field",
+    "image": "dataset\\drive_subset\\118.jpg"
+  },
+  {
+    "idx": 23,
+    "caption": "a bird flying over a body of water",
+    "image": "dataset\\drive_subset\\119.jpg"
+  },
+  {
+    "idx": 24,
+    "caption": "a man riding a wave on top of a surfboard",
+    "image": "dataset\\drive_subset\\12.jpg"
+  },
+  {
+    "idx": 25,
+    "caption": "a train covered in graffiti",
+    "image": "dataset\\drive_subset\\120.jpg"
+  },
+  {
+    "idx": 26,
+    "caption": "a man holding a red frth in his hand",
+    "image": "dataset\\drive_subset\\121.jpg"
+  },
+  {
+    "idx": 27,
+    "caption": "a man in a black shirt",
+    "image": "dataset\\drive_subset\\122.jpg"
+  },
+  {
+    "idx": 28,
+    "caption": "teddy bears in a display",
+    "image": "dataset\\drive_subset\\123.jpg"
+  },
+  {
+    "idx": 29,
+    "caption": "a kitchen with a refrigerator and a window",
+    "image": "dataset\\drive_subset\\124.jpg"
+  },
+  {
+    "idx": 30,
+    "caption": "a person jumping in the air on skis",
+    "image": "dataset\\drive_subset\\125.jpg"
+  },
+  {
+    "idx": 31,
+    "caption": "a woman taking a picture of herself in a bathroom mirror",
+    "image": "dataset\\drive_subset\\126.jpg"
+  },
+  {
+    "idx": 32,
+    "caption": "a snowboarder doing a trick in the air",
+    "image": "dataset\\drive_subset\\127.jpg"
+  },
+  {
+    "idx": 33,
+    "caption": "a man sitting at a table with plates of food",
+    "image": "dataset\\drive_subset\\128.jpg"
+  },
+  {
+    "idx": 34,
+    "caption": "a woman sitting on a bed holding a wii game controller",
+    "image": "dataset\\drive_subset\\129.jpg"
+  },
+  {
+    "idx": 35,
+    "caption": "a table topped with bowls of fruit and a banana",
+    "image": "dataset\\drive_subset\\13.jpg"
+  },
+  {
+    "idx": 36,
+    "caption": "a pizza oven with a pizza inside of it",
+    "image": "dataset\\drive_subset\\130.jpg"
+  },
+  {
+    "idx": 37,
+    "caption": "a street sign on the corner of a two story house",
+    "image": "dataset\\drive_subset\\131.jpg"
+  },
+  {
+    "idx": 38,
+    "caption": "a black and white photo of a group of boys",
+    "image": "dataset\\drive_subset\\132.jpg"
+  },
+  {
+    "idx": 39,
+    "caption": "cupcakes on a table",
+    "image": "dataset\\drive_subset\\133.jpg"
+  },
+  {
+    "idx": 40,
+    "caption": "a woman flying a kite in a park",
+    "image": "dataset\\drive_subset\\134.jpg"
+  },
+  {
+    "idx": 41,
+    "caption": "a crowd of people watching a snowboarder",
+    "image": "dataset\\drive_subset\\135.jpg"
+  },
+  {
+    "idx": 42,
+    "caption": "a man walking up a set of stairs in front of a brick building",
+    "image": "dataset\\drive_subset\\136.jpg"
+  },
+  {
+    "idx": 43,
+    "caption": "a cat standing on its hinds",
+    "image": "dataset\\drive_subset\\137.jpg"
+  },
+  {
+    "idx": 44,
+    "caption": "a person on a motorcycle",
+    "image": "dataset\\drive_subset\\138.jpg"
+  },
+  {
+    "idx": 45,
+    "caption": "a person riding a motorcycle down a dirt road",
+    "image": "dataset\\drive_subset\\139.jpg"
+  },
+  {
+    "idx": 46,
+    "caption": "a baseball player swinging a bat at a baseball game",
+    "image": "dataset\\drive_subset\\14.jpg"
+  },
+  {
+    "idx": 47,
+    "caption": "a kitchen with white cabinets and a ceiling fan",
+    "image": "dataset\\drive_subset\\140.jpg"
+  },
+  {
+    "idx": 48,
+    "caption": "a bunch of white toilets",
+    "image": "dataset\\drive_subset\\141.jpg"
+  },
+  {
+    "idx": 49,
+    "caption": "a group of people playing a game in a field",
+    "image": "dataset\\drive_subset\\142.jpg"
+  },
+  {
+    "idx": 50,
+    "caption": "a group of horses grazing by a river",
+    "image": "dataset\\drive_subset\\143.jpg"
+  },
+  {
+    "idx": 51,
+    "caption": "the plane is white",
+    "image": "dataset\\drive_subset\\144.jpg"
+  },
+  {
+    "idx": 52,
+    "caption": "the zebras are black and white",
+    "image": "dataset\\drive_subset\\145.jpg"
+  },
+  {
+    "idx": 53,
+    "caption": "a boy on a skateboard",
+    "image": "dataset\\drive_subset\\146.jpg"
+  },
+  {
+    "idx": 54,
+    "caption": "a fighter jet flying through a cloudy sky",
+    "image": "dataset\\drive_subset\\147.jpg"
+  },
+  {
+    "idx": 55,
+    "caption": "a black and white photo of a river with colorful umbrellas",
+    "image": "dataset\\drive_subset\\148.jpg"
+  },
+  {
+    "idx": 56,
+    "caption": "a bunch of bananas hanging from a banana tree",
+    "image": "dataset\\drive_subset\\149.jpg"
+  },
+  {
+    "idx": 57,
+    "caption": "a cat laying in a sink in a bathroom",
+    "image": "dataset\\drive_subset\\15.jpg"
+  },
+  {
+    "idx": 58,
+    "caption": "a red bench sitting on the side of a body of water",
+    "image": "dataset\\drive_subset\\150.jpg"
+  },
+  {
+    "idx": 59,
+    "caption": "a man walking through an airport terminal with a plane in the background",
+    "image": "dataset\\drive_subset\\151.jpg"
+  },
+  {
+    "idx": 60,
+    "caption": "a tall clock tower lit up at night",
+    "image": "dataset\\drive_subset\\152.jpg"
+  },
+  {
+    "idx": 61,
+    "caption": "a man riding a white horse",
+    "image": "dataset\\drive_subset\\153.jpg"
+  },
+  {
+    "idx": 62,
+    "caption": "a living room filled with furniture and a stone fireplace",
+    "image": "dataset\\drive_subset\\154.jpg"
+  },
+  {
+    "idx": 63,
+    "caption": "a desk with two computer monitors and a keyboard",
+    "image": "dataset\\drive_subset\\155.jpg"
+  },
+  {
+    "idx": 64,
+    "caption": "a horse pulling a carriage",
+    "image": "dataset\\drive_subset\\156.jpg"
+  },
+  {
+    "idx": 65,
+    "caption": "a brown horse and a white dog in a field",
+    "image": "dataset\\drive_subset\\157.jpg"
+  },
+  {
+    "idx": 66,
+    "caption": "two motorcycles parked on the side of the road",
+    "image": "dataset\\drive_subset\\158.jpg"
+  },
+  {
+    "idx": 67,
+    "caption": "a baby sleeping on a bed with a blue curtain in the background",
+    "image": "dataset\\drive_subset\\159.jpg"
+  },
+  {
+    "idx": 68,
+    "caption": "a living room filled with furniture and large windows",
+    "image": "dataset\\drive_subset\\16.jpg"
+  },
+  {
+    "idx": 69,
+    "caption": "a woman holding a tennis racket",
+    "image": "dataset\\drive_subset\\160.jpg"
+  },
+  {
+    "idx": 70,
+    "caption": "a bunch of oranges",
+    "image": "dataset\\drive_subset\\161.jpg"
+  },
+  {
+    "idx": 71,
+    "caption": "a woman sitting next to a stack of luggage",
+    "image": "dataset\\drive_subset\\162.jpg"
+  },
+  {
+    "idx": 72,
+    "caption": "a white plate with food on it",
+    "image": "dataset\\drive_subset\\163.jpg"
+  },
+  {
+    "idx": 73,
+    "caption": "a baseball game in progress",
+    "image": "dataset\\drive_subset\\164.jpg"
+  },
+  {
+    "idx": 74,
+    "caption": "a wedding cake on a table",
+    "image": "dataset\\drive_subset\\165.jpg"
+  },
+  {
+    "idx": 75,
+    "caption": "a person holding a camera with cupcakes on it",
+    "image": "dataset\\drive_subset\\166.jpg"
+  },
+  {
+    "idx": 76,
+    "caption": "a group of people skiing down a mountain",
+    "image": "dataset\\drive_subset\\167.jpg"
+  },
+  {
+    "idx": 77,
+    "caption": "a dough with sprin and sprin on a black surface",
+    "image": "dataset\\drive_subset\\168.jpg"
+  },
+  {
+    "idx": 78,
+    "caption": "an elephant standing in a fenced in area",
+    "image": "dataset\\drive_subset\\169.jpg"
+  },
+  {
+    "idx": 79,
+    "caption": "a person on skis in a snowy forest",
+    "image": "dataset\\drive_subset\\17.jpg"
+  },
+  {
+    "idx": 80,
+    "caption": "a little girl holding an umbrella in the rain",
+    "image": "dataset\\drive_subset\\170.jpg"
+  },
+  {
+    "idx": 81,
+    "caption": "two baseball players on the field",
+    "image": "dataset\\drive_subset\\171.jpg"
+  },
+  {
+    "idx": 82,
+    "caption": "a fire truck is parked on the side of the road",
+    "image": "dataset\\drive_subset\\172.jpg"
+  },
+  {
+    "idx": 83,
+    "caption": "a white computer keyboard sitting on top of a desk",
+    "image": "dataset\\drive_subset\\173.jpg"
+  },
+  {
+    "idx": 84,
+    "caption": "two cats sitting on a couch",
+    "image": "dataset\\drive_subset\\174.jpg"
+  },
+  {
+    "idx": 85,
+    "caption": "the bus is yellow",
+    "image": "dataset\\drive_subset\\175.jpg"
+  },
+  {
+    "idx": 86,
+    "caption": "a bedroom with a bed and a window",
+    "image": "dataset\\drive_subset\\176.jpg"
+  },
+  {
+    "idx": 87,
+    "caption": "a man and his dog are in the ocean",
+    "image": "dataset\\drive_subset\\177.jpg"
+  },
+  {
+    "idx": 88,
+    "caption": "a train on the tracks",
+    "image": "dataset\\drive_subset\\178.jpg"
+  },
+  {
+    "idx": 89,
+    "caption": "an orange and white cat sitting on top of a suitcase",
+    "image": "dataset\\drive_subset\\179.jpg"
+  },
+  {
+    "idx": 90,
+    "caption": "a man feeding a gi",
+    "image": "dataset\\drive_subset\\18.jpg"
+  },
+  {
+    "idx": 91,
+    "caption": "a man sitting at a table with two plates of food",
+    "image": "dataset\\drive_subset\\180.jpg"
+  },
+  {
+    "idx": 92,
+    "caption": "a green bench sitting in the middle of a forest",
+    "image": "dataset\\drive_subset\\181.jpg"
+  },
+  {
+    "idx": 93,
+    "caption": "a rooster on the beach",
+    "image": "dataset\\drive_subset\\182.jpg"
+  },
+  {
+    "idx": 94,
+    "caption": "a train traveling down the tracks near a signal signal",
+    "image": "dataset\\drive_subset\\183.jpg"
+  },
+  {
+    "idx": 95,
+    "caption": "a sheep and a lamb standing in a field",
+    "image": "dataset\\drive_subset\\184.jpg"
+  },
+  {
+    "idx": 96,
+    "caption": "red flowers in a vase",
+    "image": "dataset\\drive_subset\\185.jpg"
+  },
+  {
+    "idx": 97,
+    "caption": "a bowl of oranges sitting on a table",
+    "image": "dataset\\drive_subset\\186.jpg"
+  },
+  {
+    "idx": 98,
+    "caption": "a woman laying in bed reading a book",
+    "image": "dataset\\drive_subset\\187.jpg"
+  },
+  {
+    "idx": 99,
+    "caption": "a man and a woman taking a picture in a mirror",
+    "image": "dataset\\drive_subset\\188.jpg"
+  },
+  {
+    "idx": 100,
+    "caption": "a woman brushing her teeth in a bathroom",
+    "image": "dataset\\drive_subset\\189.jpg"
+  },
+  {
+    "idx": 101,
+    "caption": "two vases on a table",
+    "image": "dataset\\drive_subset\\19.jpg"
+  },
+  {
+    "idx": 102,
+    "caption": "a woman holding a plate with a piece of cake on it",
+    "image": "dataset\\drive_subset\\190.jpg"
+  },
+  {
+    "idx": 103,
+    "caption": "a desk with two computer monitors on it",
+    "image": "dataset\\drive_subset\\191.jpg"
+  },
+  {
+    "idx": 104,
+    "caption": "a black cat sitting in a white sink",
+    "image": "dataset\\drive_subset\\192.jpg"
+  },
+  {
+    "idx": 105,
+    "caption": "a man on a surfboard in the water",
+    "image": "dataset\\drive_subset\\193.jpg"
+  },
+  {
+    "idx": 106,
+    "caption": "the bus is red",
+    "image": "dataset\\drive_subset\\194.jpg"
+  },
+  {
+    "idx": 107,
+    "caption": "the zebras are black and white",
+    "image": "dataset\\drive_subset\\195.jpg"
+  },
+  {
+    "idx": 108,
+    "caption": "a man riding a skateboard down the side of a ramp",
+    "image": "dataset\\drive_subset\\196.jpg"
+  },
+  {
+    "idx": 109,
+    "caption": "three people sitting on a bench overlooking the ocean",
+    "image": "dataset\\drive_subset\\197.jpg"
+  },
+  {
+    "idx": 110,
+    "caption": "the zebra is black and white",
+    "image": "dataset\\drive_subset\\198.jpg"
+  },
+  {
+    "idx": 111,
+    "caption": "the bowl is white",
+    "image": "dataset\\drive_subset\\199.jpg"
+  },
+  {
+    "idx": 112,
+    "caption": "a woman is preparing a sandwich on a plate",
+    "image": "dataset\\drive_subset\\2.jpg"
+  },
+  {
+    "idx": 113,
+    "caption": "a pizza with meat and cheese on it",
+    "image": "dataset\\drive_subset\\20.jpg"
+  },
+  {
+    "idx": 114,
+    "caption": "a living room filled with furniture and a flat screen tv",
+    "image": "dataset\\drive_subset\\21.jpg"
+  },
+  {
+    "idx": 115,
+    "caption": "a group of people playing a game on a field",
+    "image": "dataset\\drive_subset\\22.jpg"
+  },
+  {
+    "idx": 116,
+    "caption": "a picture of a man and a woman in a bed",
+    "image": "dataset\\drive_subset\\23.jpg"
+  },
+  {
+    "idx": 117,
+    "caption": "the sky is blue",
+    "image": "dataset\\drive_subset\\24.jpg"
+  },
+  {
+    "idx": 118,
+    "caption": "two elephants in a field",
+    "image": "dataset\\drive_subset\\25.jpg"
+  },
+  {
+    "idx": 119,
+    "caption": "the truck is yellow",
+    "image": "dataset\\drive_subset\\26.jpg"
+  },
+  {
+    "idx": 120,
+    "caption": "a group of motorcycles",
+    "image": "dataset\\drive_subset\\27.jpg"
+  },
+  {
+    "idx": 121,
+    "caption": "a crowd of people",
+    "image": "dataset\\drive_subset\\28.jpg"
+  },
+  {
+    "idx": 122,
+    "caption": "a man sitting in a chair with a tie on",
+    "image": "dataset\\drive_subset\\29.jpg"
+  },
+  {
+    "idx": 123,
+    "caption": "a white plate with a banana on it",
+    "image": "dataset\\drive_subset\\3.jpg"
+  },
+  {
+    "idx": 124,
+    "caption": "a man standing in a kitchen with a dog",
+    "image": "dataset\\drive_subset\\30.jpg"
+  },
+  {
+    "idx": 125,
+    "caption": "a herd of sheep",
+    "image": "dataset\\drive_subset\\31.jpg"
+  },
+  {
+    "idx": 126,
+    "caption": "a group of people riding horses on a beach",
+    "image": "dataset\\drive_subset\\32.jpg"
+  },
+  {
+    "idx": 127,
+    "caption": "a group of people playing with a dog in a field",
+    "image": "dataset\\drive_subset\\33.jpg"
+  },
+  {
+    "idx": 128,
+    "caption": "a river in the middle of a town",
+    "image": "dataset\\drive_subset\\34.jpg"
+  },
+  {
+    "idx": 129,
+    "caption": "a traffic light with a road sign on it",
+    "image": "dataset\\drive_subset\\35.jpg"
+  },
+  {
+    "idx": 130,
+    "caption": "a woman holding a baby in her arms",
+    "image": "dataset\\drive_subset\\36.jpg"
+  },
+  {
+    "idx": 131,
+    "caption": "a nintendo game system",
+    "image": "dataset\\drive_subset\\37.jpg"
+  },
+  {
+    "idx": 132,
+    "caption": "a bathroom with a toilet, sink, and mirror",
+    "image": "dataset\\drive_subset\\38.jpg"
+  },
+  {
+    "idx": 133,
+    "caption": "a baby laying on the floor next to a toy",
+    "image": "dataset\\drive_subset\\39.jpg"
+  },
+  {
+    "idx": 134,
+    "caption": "a row of motorcycles parked on the side of the road",
+    "image": "dataset\\drive_subset\\4.jpg"
+  },
+  {
+    "idx": 135,
+    "caption": "a cat standing on a toilet in a bathroom",
+    "image": "dataset\\drive_subset\\40.jpg"
+  },
+  {
+    "idx": 136,
+    "caption": "a bowl of rice, brocco, brocco, brocco, brocco, brocco brocco brocco brocco brocco brocco brocco brocco brocco brocco brocco",
+    "image": "dataset\\drive_subset\\41.jpg"
+  },
+  {
+    "idx": 137,
+    "caption": "a vase of flowers sitting on top of a dresser",
+    "image": "dataset\\drive_subset\\42.jpg"
+  },
+  {
+    "idx": 138,
+    "caption": "a woman sitting on a couch with a laptop",
+    "image": "dataset\\drive_subset\\43.jpg"
+  },
+  {
+    "idx": 139,
+    "caption": "a group of people walking down a street with a bunch of bananas on their heads",
+    "image": "dataset\\drive_subset\\44.jpg"
+  },
+  {
+    "idx": 140,
+    "caption": "a white plate with food on it",
+    "image": "dataset\\drive_subset\\45.jpg"
+  },
+  {
+    "idx": 141,
+    "caption": "a person jumping in the air on a snowboard",
+    "image": "dataset\\drive_subset\\46.jpg"
+  },
+  {
+    "idx": 142,
+    "caption": "a group of zebras",
+    "image": "dataset\\drive_subset\\47.jpg"
+  },
+  {
+    "idx": 143,
+    "caption": "a man doing a trick on a skateboard",
+    "image": "dataset\\drive_subset\\48.jpg"
+  },
+  {
+    "idx": 144,
+    "caption": "two buses on the road",
+    "image": "dataset\\drive_subset\\49.jpg"
+  },
+  {
+    "idx": 145,
+    "caption": "a white plate with food on it",
+    "image": "dataset\\drive_subset\\5.jpg"
+  },
+  {
+    "idx": 146,
+    "caption": "a small dog wearing a costume on a leash",
+    "image": "dataset\\drive_subset\\50.jpg"
+  },
+  {
+    "idx": 147,
+    "caption": "a woman sitting at a table with a laptop",
+    "image": "dataset\\drive_subset\\51.jpg"
+  },
+  {
+    "idx": 148,
+    "caption": "a man standing next to a parked bike",
+    "image": "dataset\\drive_subset\\52.jpg"
+  },
+  {
+    "idx": 149,
+    "caption": "a white refrigerator freezer",
+    "image": "dataset\\drive_subset\\53.jpg"
+  },
+  {
+    "idx": 150,
+    "caption": "a group of people standing around a fruit stand",
+    "image": "dataset\\drive_subset\\54.jpg"
+  },
+  {
+    "idx": 151,
+    "caption": "the sky is clear and blue",
+    "image": "dataset\\drive_subset\\55.jpg"
+  },
+  {
+    "idx": 152,
+    "caption": "a wooden cutting board",
+    "image": "dataset\\drive_subset\\56.jpg"
+  },
+  {
+    "idx": 153,
+    "caption": "a group of people standing in front of a truck",
+    "image": "dataset\\drive_subset\\57.jpg"
+  },
+  {
+    "idx": 154,
+    "caption": "a bike leaning against a wall",
+    "image": "dataset\\drive_subset\\58.jpg"
+  },
+  {
+    "idx": 155,
+    "caption": "the table is black",
+    "image": "dataset\\drive_subset\\59.jpg"
+  },
+  {
+    "idx": 156,
+    "caption": "black and white marble floor",
+    "image": "dataset\\drive_subset\\6.jpg"
+  },
+  {
+    "idx": 157,
+    "caption": "a black bird sitting on a branch of a tree",
+    "image": "dataset\\drive_subset\\60.jpg"
+  },
+  {
+    "idx": 158,
+    "caption": "a man playing tennis on a tennis court",
+    "image": "dataset\\drive_subset\\61.jpg"
+  },
+  {
+    "idx": 159,
+    "caption": "a desk with a laptop and a monitor on it",
+    "image": "dataset\\drive_subset\\62.jpg"
+  },
+  {
+    "idx": 160,
+    "caption": "a cat sitting in a bowl on a coffee table",
+    "image": "dataset\\drive_subset\\63.jpg"
+  },
+  {
+    "idx": 161,
+    "caption": "a brown teddy bear sitting on a table",
+    "image": "dataset\\drive_subset\\64.jpg"
+  },
+  {
+    "idx": 162,
+    "caption": "a couple of figurines on a plate of pizza",
+    "image": "dataset\\drive_subset\\65.jpg"
+  },
+  {
+    "idx": 163,
+    "caption": "a living room filled with furniture and a flat screen tv",
+    "image": "dataset\\drive_subset\\66.jpg"
+  },
+  {
+    "idx": 164,
+    "caption": "a cat sitting on a desk next to a laptop",
+    "image": "dataset\\drive_subset\\67.jpg"
+  },
+  {
+    "idx": 165,
+    "caption": "a black cat standing next to a motorcycle",
+    "image": "dataset\\drive_subset\\68.jpg"
+  },
+  {
+    "idx": 166,
+    "caption": "a woman playing tennis on a tennis court",
+    "image": "dataset\\drive_subset\\69.jpg"
+  },
+  {
+    "idx": 167,
+    "caption": "a teddy bear sitting on a chair in a room",
+    "image": "dataset\\drive_subset\\7.jpg"
+  },
+  {
+    "idx": 168,
+    "caption": "a man carrying a surfboard on the beach",
+    "image": "dataset\\drive_subset\\70.jpg"
+  },
+  {
+    "idx": 169,
+    "caption": "a white plate topped with a piece of chicken and broiled broiled broiled broiled broiled broiled broiled broiled broiled",
+    "image": "dataset\\drive_subset\\71.jpg"
+  },
+  {
+    "idx": 170,
+    "caption": "a canal with boats and a train on it",
+    "image": "dataset\\drive_subset\\72.jpg"
+  },
+  {
+    "idx": 171,
+    "caption": "an old black and white photo of a city",
+    "image": "dataset\\drive_subset\\73.jpg"
+  },
+  {
+    "idx": 172,
+    "caption": "a man riding a wave on top of a surfboard",
+    "image": "dataset\\drive_subset\\74.jpg"
+  },
+  {
+    "idx": 173,
+    "caption": "a person walking down the street with an umbrella",
+    "image": "dataset\\drive_subset\\75.jpg"
+  },
+  {
+    "idx": 174,
+    "caption": "a plate of food on a wooden table",
+    "image": "dataset\\drive_subset\\76.jpg"
+  },
+  {
+    "idx": 175,
+    "caption": "a group of people playing checkers on the deck of a ship",
+    "image": "dataset\\drive_subset\\77.jpg"
+  },
+  {
+    "idx": 176,
+    "caption": "a woman standing in a field talking on a cell",
+    "image": "dataset\\drive_subset\\78.jpg"
+  },
+  {
+    "idx": 177,
+    "caption": "a cat sitting on top of a desk next to a remote control",
+    "image": "dataset\\drive_subset\\79.jpg"
+  },
+  {
+    "idx": 178,
+    "caption": "a group of people riding horses in a field",
+    "image": "dataset\\drive_subset\\8.jpg"
+  },
+  {
+    "idx": 179,
+    "caption": "blue and white pottery",
+    "image": "dataset\\drive_subset\\80.jpg"
+  },
+  {
+    "idx": 180,
+    "caption": "the cat is looking out the window",
+    "image": "dataset\\drive_subset\\81.jpg"
+  },
+  {
+    "idx": 181,
+    "caption": "a view of the london eye and big ben in the distance",
+    "image": "dataset\\drive_subset\\82.jpg"
+  },
+  {
+    "idx": 182,
+    "caption": "a bunch of croises",
+    "image": "dataset\\drive_subset\\83.jpg"
+  },
+  {
+    "idx": 183,
+    "caption": "a young boy riding a white horse in a field",
+    "image": "dataset\\drive_subset\\84.jpg"
+  },
+  {
+    "idx": 184,
+    "caption": "a group of people riding horses in a field",
+    "image": "dataset\\drive_subset\\85.jpg"
+  },
+  {
+    "idx": 185,
+    "caption": "tennis court with white lines",
+    "image": "dataset\\drive_subset\\86.jpg"
+  },
+  {
+    "idx": 186,
+    "caption": "the gis are brown and white",
+    "image": "dataset\\drive_subset\\87.jpg"
+  },
+  {
+    "idx": 187,
+    "caption": "a man preparing a pizza in a kitchen",
+    "image": "dataset\\drive_subset\\88.jpg"
+  },
+  {
+    "idx": 188,
+    "caption": "a white horse pulling a carriage down a street",
+    "image": "dataset\\drive_subset\\89.jpg"
+  },
+  {
+    "idx": 189,
+    "caption": "the boy is wearing a blue shirt",
+    "image": "dataset\\drive_subset\\9.jpg"
+  },
+  {
+    "idx": 190,
+    "caption": "two zebras eating grass",
+    "image": "dataset\\drive_subset\\90.jpg"
+  },
+  {
+    "idx": 191,
+    "caption": "a bird is standing in the water near some reeds",
+    "image": "dataset\\drive_subset\\91.jpg"
+  },
+  {
+    "idx": 192,
+    "caption": "a woman in a hospital bed talking on a phone",
+    "image": "dataset\\drive_subset\\92.jpg"
+  },
+  {
+    "idx": 193,
+    "caption": "a man in a field playing with a frc",
+    "image": "dataset\\drive_subset\\93.jpg"
+  },
+  {
+    "idx": 194,
+    "caption": "a man on a skateboard doing a trick",
+    "image": "dataset\\drive_subset\\94.jpg"
+  },
+  {
+    "idx": 195,
+    "caption": "a man holding a surfboard",
+    "image": "dataset\\drive_subset\\95.jpg"
+  },
+  {
+    "idx": 196,
+    "caption": "a man on a motorcycle at a gas station",
+    "image": "dataset\\drive_subset\\96.jpg"
+  },
+  {
+    "idx": 197,
+    "caption": "a person walking down the street with a colorful umbrella",
+    "image": "dataset\\drive_subset\\97.jpg"
+  },
+  {
+    "idx": 198,
+    "caption": "a cat sitting on the roof of a car",
+    "image": "dataset\\drive_subset\\98.jpg"
+  },
+  {
+    "idx": 199,
+    "caption": "a large body of water",
+    "image": "dataset\\drive_subset\\99.jpg"
+  }
+]
