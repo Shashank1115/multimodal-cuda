@@ -1,0 +1,77 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.log
+
+# Python cache and build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+.ipynb_checkpoints/
+
+# Environment and config
+.env
+.env.*
+*.bak
+*.cfg
+*.ini
+*.jsonl
+
+# Large data and model files
+tmp_downloads/
+datasets/
+checkpoints/
+models/
+outputs/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.h5
+*.pt
+*.pth
+*.onnx
+*.bin
+*.weights
+*.ckpt
+
+# Logs and temp files
+logs/
+*.log
+*.tmp
+*.temp
+*.out
+
+# FastAPI / Streamlit / Node cache
+.cache/
+*.db
+npm-debug.log*
+node_modules/
+
+# System files
+*.bat
+*.exe
+*.dll
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# AWS / Credentials (safety)
+.aws/
+*.pem
+*.key
